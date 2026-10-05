@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+      Window background only. The app paints every surface itself from the
+      resolved Material 3 tokens, so this colour just avoids a white flash on
+      cold start in dark mode. It is intentionally a neutral, not a brand tone.
+    -->
+    <color name="app_window_background">#FFFBFE</color>
+</resources>

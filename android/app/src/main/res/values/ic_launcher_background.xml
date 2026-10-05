@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Neutral graphite launcher background: the app itself has no brand colour,
+         so the icon does not impose one either. -->
+    <color name="ic_launcher_background">#2B2A28</color>
+</resources>
